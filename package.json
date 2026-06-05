@@ -1,0 +1,20 @@
+{
+  "name": "com.yes.sdk",
+  "version": "1.0.0",
+  "displayName": "YES SDK",
+  "description": "Unity SDK for the YES platform. Lets WebGL games submit scores, fetch player info, show rewarded and interstitial ads, trigger haptics, and request coin purchases. Mirrors the YES JavaScript SDK 1:1.",
+  "unity": "2021.3",
+  "keywords": ["yes", "webgl", "leaderboard", "ads", "haptic", "purchase"],
+  "author": {
+    "name": "Yes!",
+    "url": "https://github.com/playonyes"
+  },
+  "license": "MIT",
+  "samples": [
+    {
+      "displayName": "Basic Integration",
+      "description": "Demo script exercising every YES SDK API.",
+      "path": "Samples~/BasicIntegration"
+    }
+  ]
+}
